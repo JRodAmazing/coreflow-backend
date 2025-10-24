@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "dgSpecHash": "Cf7EYPH/XAw=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'coverlet.collector (>= 6.0.2)' for 'net9.0'.",
+      "projectPath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "filePath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "libraryId": "coverlet.collector",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.NET.Test.Sdk (>= 17.12.0)' for 'net9.0'.",
+      "projectPath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "filePath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "libraryId": "Microsoft.NET.Test.Sdk",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'xunit (>= 2.9.2)' for 'net9.0'.",
+      "projectPath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "filePath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "libraryId": "xunit",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'xunit.runner.visualstudio (>= 2.8.2)' for 'net9.0'.",
+      "projectPath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "filePath": "C:\\Users\\jcrod\\coreflow-backend\\coreflow-backend\\tests\\CoreFlow.UnitTests\\CoreFlow.UnitTests.csproj",
+      "libraryId": "xunit.runner.visualstudio",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
+}

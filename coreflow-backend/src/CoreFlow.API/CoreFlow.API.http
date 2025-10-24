@@ -1,0 +1,6 @@
+@CoreFlow.API_HostAddress = http://localhost:5210
+
+GET {{CoreFlow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

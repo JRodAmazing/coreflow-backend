@@ -1,0 +1,17 @@
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\bin\Debug\net9.0\CoreFlow.Infrastructure.deps.json
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\bin\Debug\net9.0\CoreFlow.Infrastructure.dll
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\bin\Debug\net9.0\CoreFlow.Infrastructure.pdb
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\bin\Debug\net9.0\CoreFlow.Core.dll
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\bin\Debug\net9.0\CoreFlow.Shared.dll
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\bin\Debug\net9.0\CoreFlow.Core.pdb
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\bin\Debug\net9.0\CoreFlow.Shared.pdb
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.Infrastructure.AssemblyInfo.cs
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.C8A70E8D.Up2Date
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.Infrastructure.dll
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\refint\CoreFlow.Infrastructure.dll
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\CoreFlow.Infrastructure.pdb
+C:\Users\jcrod\coreflow-backend\src\CoreFlow.Infrastructure\obj\Debug\net9.0\ref\CoreFlow.Infrastructure.dll
